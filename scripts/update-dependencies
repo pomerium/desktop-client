@@ -15,12 +15,11 @@ require-command() {
 update-tools() {
 	pushd "$_project_root"
 
-	require-command asdf
+	require-command mise
 
-	asdf install action-validator latest
-	asdf set action-validator latest
-	asdf install nodejs latest:26
-	asdf set nodejs latest:26
+	mise upgrade --bump --pin \
+		action-validator \
+		nodejs@26
 
 	popd
 }
