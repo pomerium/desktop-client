@@ -61,7 +61,7 @@ const ManualClientCertSelection: FC<ManualClientCertSelectionProps> = ({
     reader.readAsText(file);
   };
   const onChangeKeyText = (evt: React.ChangeEvent<HTMLInputElement>) => {
-    saveCertText(evt.target.value);
+    saveKeyText(evt.target.value);
   };
   const onDeleteCert = () => {
     onChangeConnection({ ...connection, clientCert: undefined });
