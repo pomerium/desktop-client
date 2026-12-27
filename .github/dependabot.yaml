@@ -4,6 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    open-pull-requests-limit: 50
     groups:
       github-actions:
         patterns:
@@ -16,6 +17,7 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    open-pull-requests-limit: 50
     cooldown:
       default-days: 7
       semver-major-days: 14
