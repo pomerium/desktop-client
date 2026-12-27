@@ -115,9 +115,9 @@
       "ajv": ">=8.18.0"
     },
     "flatted": ">=3.4.2",
-    "minimatch@^9": "^11.0.10",
     "minimatch@^10": "^11.0.10",
     "minimatch@^11": "^11.0.10",
+    "minimatch@^9": "^11.0.10",
     "picomatch": ">=2.3.2",
     "protobufjs@^7": "^7.6.6",
     "semver@^5": "^5.7.3",
